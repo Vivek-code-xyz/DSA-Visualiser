@@ -1,0 +1,5 @@
+{
+  "name": "DSA Visualizer",
+  "description": "An interactive Data Structures and Algorithms visualizer featuring sorting, searching, graph, and tree algorithms with step-by-step animations.",
+  "requestFramePermissions": []
+}
